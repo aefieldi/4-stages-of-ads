@@ -304,6 +304,48 @@ button{font:inherit;color:inherit}
   *{transition:none!important;animation:none!important}
 }
 </style>
+<style id="xo-css">
+.xo{max-width:980px;margin:0 auto;padding:56px 20px 30px}
+.xo .xk{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mint)}
+.xo h2{font-family:var(--serif);font-weight:600;font-size:clamp(30px,4.4vw,46px);line-height:1.08;margin:10px 0 0;color:var(--txt)}
+.xo h2 em{font-style:italic;background:var(--hl);-webkit-background-clip:text;background-clip:text;color:transparent}
+.xo .xs{margin-top:12px;color:var(--txt2);font-size:17px;max-width:44em}
+.xo .xcard{margin-top:22px;border:1px solid var(--line2);border-radius:22px;padding:22px;background:linear-gradient(160deg,rgba(139,95,199,.22),rgba(26,26,48,.65) 60%)}
+.xo .xrow{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;padding:14px 4px;border-top:1px solid var(--line)}
+.xo .xrow:first-child{border-top:0}
+.xo .xrow input[type=checkbox]{width:24px;height:24px;margin-top:2px;accent-color:#7EECD4}
+.xo .xrow b{display:block;color:var(--txt);font-weight:600}
+.xo .xrow span{color:var(--txt3);font-size:14.5px}
+.xo .xres{margin-top:16px;padding:20px;border-radius:18px;background:rgba(13,13,26,.6);border:1px solid var(--line)}
+.xo .xres .big{font-family:var(--serif);font-style:italic;font-weight:600;font-size:clamp(21px,2.5vw,27px);line-height:1.3;color:var(--txt)}
+.xo .xres .big b{color:var(--gold)}
+.xo .xres ul{margin:12px 0 0;padding-left:18px;color:var(--txt2)}
+.xo .xres li{margin:4px 0}
+.xo label.xl{display:block;margin-top:14px;color:var(--txt2);font-size:15px}
+.xo textarea,.xo input[type=text],.xo input[type=email]{width:100%;margin-top:6px;padding:12px 14px;border-radius:14px;border:1px solid var(--line2);background:rgba(13,13,26,.7);color:var(--txt);font:16px var(--sans);min-height:48px;box-sizing:border-box}
+.xo .sgrid{display:grid;gap:10px;margin-top:20px}
+.xo .sitem{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start;padding:16px 18px;border-radius:18px;background:var(--panel);border:1px solid var(--line)}
+.xo .sl{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.xo .st{margin-top:6px;color:var(--txt);font-size:15.5px;line-height:1.55;white-space:pre-line}
+.xo .scp{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--txt);font:600 13.5px var(--sans);cursor:pointer;white-space:nowrap}
+.xo .sprompt{margin-top:14px;padding:22px;border-radius:20px;background:linear-gradient(140deg,#062e36,#0f4a5e);border:1px solid rgba(126,236,212,.25)}
+.xo .sprompt pre{margin:10px 0 0;white-space:pre-wrap;font:14.5px/1.55 var(--sans);color:#f4fbfb;max-height:280px;overflow:auto}
+.xo .sprompt .scp{margin-top:14px;background:var(--gold);color:#1a1230;border:0}
+.xo .xnext{margin-top:40px;text-align:center}
+.xo .xtie{margin:14px auto 0;max-width:36em;color:var(--txt2)}
+.xo .xbtn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;margin-top:20px;padding:0 28px;border-radius:999px;background:var(--txt);color:var(--night);font:700 16px var(--sans);text-decoration:none}
+.xo .xsend{margin:30px auto 0;max-width:560px;text-align:left;border:1px solid var(--line2);border-radius:22px;padding:22px;background:rgba(26,26,48,.7)}
+.xo .xsend h3{font-family:var(--serif);font-size:28px;font-weight:600;margin:0;color:var(--txt)}
+.xo .xsend p{color:var(--txt2);margin:8px 0 0}
+.xo .xform,.xo .xcopy{display:none}.xo .xform.on,.xo .xcopy.on{display:block}
+.xo .xcons{display:flex;gap:10px;align-items:flex-start;margin-top:14px;color:var(--txt2);font-size:14.5px}
+.xo .xcons input{width:22px;height:22px;flex:none;accent-color:#7EECD4}
+.xo .xhp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.xo .xgo{width:100%;min-height:50px;margin-top:16px;border:0;border-radius:999px;background:linear-gradient(120deg,#fcf0b9,#E8C36A 45%,#D9AE5C);color:#1a1230;font:700 16px var(--sans);cursor:pointer}
+.xo .xmsg{min-height:1.4em;margin-top:10px;color:var(--mint);font-size:14.5px}
+.xo :focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+@media (max-width:560px){.xo .sitem{grid-template-columns:1fr}.xo .scp{justify-self:start}}
+</style>
 </head>
 <body>
 <section class="wrap walk" aria-labelledby="walk-h">
@@ -367,7 +409,7 @@ button{font:inherit;color:inherit}
       <tbody>
         <tr><td>01</td><td>Small test budget, a few days</td><td>A banner cold traffic picked</td></tr>
         <tr><td>02</td><td>Same small budget again</td><td>Positioning that converts strangers</td></tr>
-        <tr><td>03</td><td>$5 a day</td><td>Followers, comments, ManyChat sends</td></tr>
+        <tr><td>03</td><td>$5 a day</td><td>Followers, comments, DM sends</td></tr>
         <tr><td>04</td><td>2–3× your front-end, daily</td><td>Members</td></tr>
         <tr class="boost"><td>Boost</td><td>Skool's money. You pay a commission per member who joins.</td><td>Cold traffic hitting a banner that already won</td></tr>
       </tbody>
@@ -397,6 +439,67 @@ button{font:inherit;color:inherit}
   <p class="found-note">You also need a Facebook Business Manager and an ad account before any of this runs. That's the bit nobody mentions until you're trying to press publish.</p>
 </section>
 
+<section class="xo" id="xo" aria-label="Where are you, steal this and your next step">
+  <p class="xk">Your turn</p>
+  <h2>Which stage are <em>you on?</em></h2>
+  <p class="xs">Tick what you've already done. I'll tell you the one campaign to run next, and the one thing you're allowed to change.</p>
+  <div class="xcard"><label class="xrow"><input type="checkbox" data-st="0"><div><b>I&#x27;ve tested 6 to 10 versions of my cover card on cold traffic</b><span>Stage 01 · Cover card</span></div></label><label class="xrow"><input type="checkbox" data-st="1"><div><b>I&#x27;ve tested my About page copy behind the winning cover</b><span>Stage 02 · About copy</span></div></label><label class="xrow"><input type="checkbox" data-st="2"><div><b>An engagement and a traffic campaign run at $5 a day, always on</b><span>Stage 03 · Engagement + traffic</span></div></label><label class="xrow"><input type="checkbox" data-st="3"><div><b>A sales campaign runs daily at 2 to 3× my front-end price</b><span>Stage 04 · Sales</span></div></label>
+    <div class="xres" id="xo-fres"></div><label class="xl">What do you want my eyes on? (optional)<textarea id="xo-ask" rows="3" placeholder="e.g. My cover card gets clicks but nobody joins. What would you change?"></textarea></label>
+  </div>
+  <p class="xk" style="margin-top:46px">Steal this</p>
+  <h2>My test briefs, <em>ready to use.</em></h2>
+  <p class="xs">Stages 01 and 02 are the homework Skool's Growth Boost needs. Here's how I do it.</p>
+  <div class="sgrid"><div class="sitem"><div><div class="sl">Cover card brief (Stage 01)</div><div class="st" id="xo-f-0">Make 6 to 10 versions of your cover image. Change only the image. Same offer, same price, same copy. Run them on a small test for a few days. Keep the one cold traffic picks.</div></div><button class="scp" type="button" data-t="xo-f-0">Copy</button></div><div class="sitem"><div><div class="sl">About page test (Stage 02)</div><div class="st" id="xo-f-1">Line 1: Who it is.
+Line 2: What it is.
+Line 3: Who it&#x27;s for.
+Line 4: How it helps.
+Write two versions. Change only the copy. Keep the winning cover.</div></div><button class="scp" type="button" data-t="xo-f-1">Copy</button></div><div class="sitem"><div><div class="sl">The rule at every stage</div><div class="st" id="xo-f-2">Change one thing. Read the numbers. Keep the winner. Then move to the next stage.</div></div><button class="scp" type="button" data-t="xo-f-2">Copy</button></div></div><div class="sprompt"><div class="sl">Your Claude prompt</div><pre id="xo-f-p">Here&#x27;s where I am on The 4 Stages of Ads to Your Skool:
+[paste your result]
+
+My community: [what it is, who it&#x27;s for, the price]
+
+Write me:
+1. Eight cover card headlines (under 6 words each) I can test on cold traffic
+2. Two versions of my About page opening: who it is, what it is, who it&#x27;s for, how it helps
+3. The one thing I should test first, and why
+
+Clear and specific. No hype, no income claims.</pre><button class="scp" type="button" data-t="xo-f-p">Copy the prompt</button></div>
+  <div class="xnext">
+  <p class="xk">Your next step</p>
+  <h2 id="xo-tailor">Build it this week. <em>Then let it run.</em></h2>
+  <p class="xtie" id="xo-tie">The ad templates, the About Page Alchemist and the AI-powered systems I used to find every version in here live inside Spiritual Business Skool.</p>
+  <a class="xbtn" href="https://www.skool.com/amanda/about" target="_blank" rel="noopener">Start my 7-day free trial</a>
+  <div class="xsend">
+    <h3>Send me your result</h3>
+    <p>I read every one and tell you what I&#x27;d test first. You also get it in your inbox so it doesn't get buried in your DMs.</p>
+    <form class="xform" id="xo-form" novalidate data-page="4-stages-of-ads">
+      <label class="xl">First name<input type="text" id="xo-name" autocomplete="given-name"></label>
+      <label class="xl">Email<input type="email" id="xo-email" autocomplete="email"></label>
+      <label class="xl">Instagram (optional)<input type="text" id="xo-ig" placeholder="@yourhandle"></label>
+      <div class="xhp" aria-hidden="true"><label>Website<input type="text" id="xo-web" tabindex="-1" autocomplete="off"></label></div>
+      <label class="xcons"><input type="checkbox" id="xo-cons"><span id="xo-constext">Yes, Amanda can email me. Unsubscribe any time.</span></label>
+      <button class="xgo" type="submit" id="xo-go">Send it to Amanda ✨</button>
+      <p class="xmsg" id="xo-msg" role="status"></p>
+    </form>
+    <div class="xcopy" id="xo-copyonly"><button class="xgo" type="button" id="xo-copyres">Copy my result</button><p class="xmsg" id="xo-msg2" role="status"></p></div>
+  </div>
+</div>
+</section>
+<script>
+(function(){var S=[["01 \u00b7 Cover card", "I've tested 6 to 10 versions of my cover card on cold traffic", "Sales, all variables off", "Small test, a few days", "The cover image: 6 to 10 versions", "Reach, spend, purchases"], ["02 \u00b7 About copy", "I've tested my About page copy behind the winning cover", "Sales, duplicate of Stage 01", "Same small test", "The About page copy", "Reach, spend, conversions"], ["03 \u00b7 Engagement + traffic", "An engagement and a traffic campaign run at $5 a day, always on", "Engagement, then traffic", "$5 a day, each", "Nothing. This one just runs", "Followers, comments, DM sends"], ["04 \u00b7 Sales", "A sales campaign runs daily at 2 to 3\u00d7 my front-end price", "Sales, registration or purchase", "2\u20133\u00d7 your front-end, daily", "The copy: link, not comment", "Cost per registration or purchase"]],K="xo.4s",d={};try{d=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+var bx=[].slice.call(document.querySelectorAll("[data-st]"));bx.forEach(function(b){b.checked=!!d[b.dataset.st];b.addEventListener("change",function(){d[b.dataset.st]=b.checked;try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}r()})});
+function price(){var p=document.getElementById("feePrice");return p&&parseFloat(p.value)>0?parseFloat(p.value):0}
+function nxt(){for(var i=0;i<4;i++)if(!d[i])return i;return 4}
+window.xoResult=function(){var i=nxt(),p=price(),L=["Done: "+(S.filter(function(s,j){return d[j]}).map(function(s){return s[0]}).join(", ")||"none yet")];
+ if(i<4){var s=S[i];L.push("Next: Stage "+s[0],"Campaign: "+s[2],"Budget: "+s[3]+(i===3&&p?" (at $"+p+" that's $"+(2*p)+" to $"+(3*p)+" a day)":""),"Change only: "+s[4],"Read it on: "+s[5])}
+ else L.push("All four are running. Hand the winning cover card and About copy to Growth Boost.");
+ if(p)L.push("Front-end price: $"+p);return L.join("\n")};
+function r(){var i=nxt(),o=document.getElementById("xo-fres");if(!o)return;var p=price();
+ if(i===4){o.innerHTML='<p class="big">All four are running. <b>Hand the winners to Growth Boost.</b></p><ul><li>Cold traffic hits a banner that already won.</li></ul>';return}
+ var s=S[i];o.innerHTML='<p class="big">Run <b>Stage '+s[0]+'</b> next.</p><ul><li>Campaign: '+s[2]+'</li><li>Budget: '+s[3]+(i===3&&p?' (at $'+p+', that\'s $'+(2*p)+' to $'+(3*p)+' a day)':'')+'</li><li>Change only: '+s[4]+'</li><li>Read it on: '+s[5]+'</li>'+(i===2?'<li>The full set-up, click by click: <a href="https://aefieldi.github.io/BTS/traffic-engagement-cheat-sheet/" target="_blank" rel="noopener" style="color:var(--mint)">my Traffic + Engagement Cheat Sheet</a></li>':'')+'</ul>'}
+var fp=document.getElementById("feePrice");if(fp)fp.addEventListener("input",r);r()})();
+</script>
+
 <section class="wrap close">
   <div class="close-card">
     <div>
@@ -412,27 +515,6 @@ button{font:inherit;color:inherit}
         <li>You have <b>somewhere to send people</b> — a Skool, a membership, a room you own</li>
         <li>You want to use dollars to buy <b>top-of-funnel reach and attention</b>, the most valuable resource there is</li>
       </ul>
-    </div>
-  </div>
-
-  <div class="paths">
-    <div class="path deep">
-      <p class="kicker" style="color:var(--mint)">Want one person looking over the whole thing?</p>
-      <h3>Book a 1:1 Strategy Audit</h3>
-      <p>Sixty minutes on your funnel, your offer ladder and your ad set-up. You walk away with a custom strategy document and your next two to three highest-leverage moves mapped to your goals — the plan, not homework to go figure out.</p>
-      <div class="path-cta">
-        <a class="btn primary" href="https://cal.com/amanda-fielding-smith-ljdz7y/strategy-audit-open" target="_blank" rel="noopener">Book my strategy audit</a>
-        <span class="scarcity"><i></i>Limited availability</span>
-      </div>
-    </div>
-    <div class="path">
-      <p class="kicker" style="color:var(--lav)">Want the templates instead?</p>
-      <h3>Come inside Spiritual Business Skool</h3>
-      <p>The About Page Alchemist, the ad templates and the AI-powered systems I used to find every version in here. Plus a room full of Puffins building it their way.</p>
-      <div class="path-cta">
-        <a class="btn" href="https://www.skool.com/amanda/about" target="_blank" rel="noopener">Start for free</a>
-        <small>7-day free trial</small>
-      </div>
     </div>
   </div>
   <p class="fine">Numbers and set-ups here are mine, from my own account and my own community, and they're a mechanism rather than a promise — ad costs move with your niche, your creative and your offer. Growth Boost terms, Meta's campaign options and Skool's commission are set by those platforms and change without asking me. Test on a small budget first, always.</p>
@@ -537,23 +619,23 @@ var STAGES = [
     title:"Buy the attention back for $5 a day",
     runs:[
       "My Instagram got hacked about a month ago and I had to rebuild it from the ground up. Instagram is my number one traffic source — organic and paid — so I started running traffic campaigns for the first time. I'd now recommend them to anyone. Traffic buys you followers. Engagement buys you comments.",
-      "The creative is a reel promoting one specific thing inside your community, with a ManyChat automation behind it that delivers the thing <em>and</em> invites them in."
+      "The creative is a reel promoting one specific thing inside your community, with a comment-to-DM automation behind it that delivers the thing <em>and</em> invites them in."
     ],
     doH:"Run these",
-    doL:["An engagement campaign at $5/day","A traffic campaign, set up the same way","Reels promoting one specific thing inside your community","A ManyChat automation that delivers it and invites them in"],
+    doL:["An engagement campaign at $5/day","A traffic campaign, set up the same way","Reels promoting one specific thing inside your community","A comment-to-DM automation that delivers it and invites them in"],
     noH:"Turn these off",
     noL:["Facebook placements. Instagram only.","Any CTA on the engagement ad except comment below."],
     setup:[
       "Make a reel about one specific thing inside your community",
-      "Wire it to a ManyChat automation that delivers it and invites them in",
+      "Wire it to a comment-to-DM automation that delivers it and invites them in",
       "Run it as an engagement campaign, $5 a day",
       "Duplicate as a traffic campaign, same creative",
       "Set placements to Instagram only on both"
     ],
-    read:["Followers gained","Comments on the ad","ManyChat sends"],
-    aside:"I have no ManyChat on Facebook, so I'm not paying for engagement I'll never answer. I'm not in there responding to Facebook comments, so I don't want to buy them.",
+    read:["Followers gained","Comments on the ad","DM sends"],
+    aside:"I have no DM automation on Facebook, so I'm not paying for engagement I'll never answer. I'm not in there responding to Facebook comments, so I don't want to buy them.",
     rule:"Right now the hook is: want the Rising Sign Business Decoder? Comment below and get it inside the 7-day free trial.",
-    cheat:{c:"Engagement, then traffic", b:"$5 a day, each", v:"Nothing — this one just runs", r:"Followers, comments, ManyChat sends"}
+    cheat:{c:"Engagement, then traffic", b:"$5 a day, each", v:"Nothing — this one just runs", r:"Followers, comments, DM sends"}
   },
   {
     n:4, id:"s4", short:"Sales",
@@ -567,7 +649,7 @@ var STAGES = [
     doH:"Run these",
     doL:["Free or freemium community → optimise for registration","Paid community → optimise for purchase","The same reels, downloaded and re-uploaded"],
     noH:"The one difference",
-    noL:["Copy says: click the link below to get this thing inside my community.","No ManyChat automation on this one. The link does the work."],
+    noL:["Copy says: click the link below to get this thing inside my community.","No DM automation on this one. The link does the work."],
     setup:[
       "Download the reels running in your Stage 03 ads",
       "Upload them to a new sales campaign",
@@ -909,5 +991,26 @@ document.addEventListener("keydown", function(ev){
 })();
 </script>
 
+<script id="xo-js">
+(function(){
+var $=function(i){return document.getElementById(i)};
+function copy(t,b){var o=b.textContent;function d(ok){b.textContent=ok?"Copied ✓":"Select and copy";setTimeout(function(){b.textContent=o},1600)}
+ try{navigator.clipboard.writeText(t).then(function(){d(true)},function(){d(false)})}catch(e){d(false)}}
+document.addEventListener("click",function(e){var b=e.target.closest(".xo .scp");if(!b)return;var t=$(b.dataset.t);if(t)copy(t.innerText,b)});
+var ask=$("xo-ask");if(ask){ask.value=localStorage.getItem("xo.ask."+location.pathname)||"";ask.addEventListener("input",function(){localStorage.setItem("xo.ask."+location.pathname,ask.value)})}
+function result(){var r=(window.xoResult?window.xoResult():"").trim();var a=ask&&ask.value.trim();return r+(a?"\n\nWhat I want Amanda's eyes on: "+a:"")}
+if(location.hostname==="aefieldi.github.io"){$("xo-form").classList.add("on")}else{$("xo-copyonly").classList.add("on")}
+$("xo-copyres").addEventListener("click",function(e){copy(result(),e.currentTarget)});
+$("xo-form").addEventListener("submit",function(e){e.preventDefault();var m=$("xo-msg"),b=$("xo-go");
+ var n=$("xo-name").value.trim(),em=$("xo-email").value.trim();
+ if(!n||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){m.textContent="Add your first name and a real email.";return}
+ if(!$("xo-cons").checked){m.textContent="Tick the box so I can email it to you.";return}
+ b.disabled=true;m.textContent="Sending…";
+ fetch("https://dzevfnonycfvczinicdk.supabase.co/functions/v1/lead-optin",{method:"POST",headers:{"Content-Type":"application/json"},
+  body:JSON.stringify({first_name:n,email:em,instagram:$("xo-ig").value.trim(),funnel:"skool-trial",page:$("xo-form").dataset.page,consent:true,consent_text:$("xo-constext").textContent.trim(),website:$("xo-web").value,result:result()})})
+ .then(function(r){return r.json().catch(function(){return{}}).then(function(d){if(r.ok&&d.ok){$("xo-form").reset();m.textContent="Sent. Check your inbox (and promotions) in the next day or two."}else m.textContent="That did not go through. Try again in a minute."})})
+ .catch(function(){m.textContent="That did not go through. Try again in a minute."}).then(function(){b.disabled=false})});
+})();
+</script>
 </body>
 </html>
